@@ -1062,6 +1062,10 @@ If a new implementation is created, this repo may be renamed to better organize 
 
 📢 Want to contribute a new language version? Let’s discuss it in the [discussions section](https://github.com/Occurify/Occurify/discussions)!
 
+## Support
+
+Occurify is free and open source. If it's useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/devJasper).
+
 ## License
 
 Copyright © 2025 Jasper Lammers. Occurify is licensed under The MIT License (MIT).
